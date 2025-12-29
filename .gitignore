@@ -1,0 +1,12 @@
+# Unreal Engine
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Unreal built data
+*_BuiltData.uasset
